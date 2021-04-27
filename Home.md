@@ -1,5 +1,31 @@
 # dgtek-admin-dash
 
+## Packages installation process
+
+You need to install the package **dgtek-map** manually:
+
+```
+yarn add dgtek-map && mv node_modules/dgtek-map/dist/map.worker.js public
+```
+
+## .env
+
+Application needs the following environment variables to be set
+```
+VUE_APP_AUTHORIZATION_KEY=...
+
+VUE_APP_BUILDINGS_API_HOST=...
+VUE_APP_API_HOST=...
+
+VUE_APP_GEOSCAPE_KEY=...
+
+VUE_APP_SECRET=...
+
+VUE_APP_PUBLIC_PATH_PRODUCTION=...
+```
+
+## WEB-WORKERS
+
 This app uses two web-workers:
 
 * admin.worker
