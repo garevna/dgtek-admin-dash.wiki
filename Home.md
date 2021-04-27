@@ -13,5 +13,5 @@ Due to the app controller each component of the app can use the web-worker by ca
 
 When web-worker responses on requests, the app controller converts this web-worker's message to the suitable app's event.
 
-
+#### [Controller Description](https://github.com/garevna/dgtek-admin-dash/wiki/Controller-common-description)
 
