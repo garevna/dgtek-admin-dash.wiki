@@ -2,7 +2,7 @@
 
 [**demo**](https://vue-command.github.io/dgtek-admin-dash/)
 
-## app controller description
+## App controller description
 
 You can use inherited methods to send requests for the workers
 
